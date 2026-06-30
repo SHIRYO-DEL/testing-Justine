@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4fd938ce7365b44da6bea896b729bd6, type: 3}
+  m_Name: Potion
+  m_EditorClassIdentifier: 
+  itemID: 1
+  itemName: Potion
+  description: Restore 50 HP.
+  icon: {fileID: 5481918069392174453, guid: 31d5c107acfc34a42b10c1a2dd940e87, type: 3}
+  price: 50
+  stackable: 1
+  maxStack: 99
